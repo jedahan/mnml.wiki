@@ -13,4 +13,5 @@ If you have an idea for a plugin, file an issue or even better [create your own]
 ### [pretty-git](https://github.com/desyncr/geometry-pretty-git)
 
 clean git repo? (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+
 dirty git repo? (ノಠ益ಠ)ノ彡┻━┻
